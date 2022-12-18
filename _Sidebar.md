@@ -1,4 +1,4 @@
-![XDbot](https://github.com/This-is-XiaoDeng/XDbot/blob/main/images/head.jpg)
+<img style="text-align:center" src="https://github.com/This-is-XiaoDeng/XDbot/blob/main/images/head.jpg" width="50%" />
 
 # XDbot Wiki
 
